@@ -1,17 +1,92 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101522">
+  <meta name="description" content="Kunj Patel — Computer Science and Engineering student building full-stack web applications with JavaScript, React, Node.js and MongoDB.">
+  <title>Kunj Patel | Full-Stack Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
-    <h1> Welcome to GIT</h1>
-    <nav class="navbar">
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#projects">Work</a>
-
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Kunj Patel home"><span class="brand-mark">K</span><span>kunj<span class="brand-dot">.</span></span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="site-nav"><span></span><span></span></button>
+    <nav id="site-nav" class="site-nav">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a>
+      <a class="nav-cta" href="https://github.com/KunjPatidar20" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
     </nav>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> COMPUTER SCIENCE & ENGINEERING</p>
+        <h1>Building useful<br><span class="gradient-text">things for the web.</span></h1>
+        <p class="hero-lede">I'm Kunj Patel, a CSE student and aspiring full-stack developer focused on building practical web applications with clean interfaces, reliable APIs and thoughtful engineering.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore projects <span aria-hidden="true">↓</span></a>
+          <a class="button button-quiet" href="https://github.com/KunjPatidar20" target="_blank" rel="noreferrer">View GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero-meta"><span>Ahmedabad, Gujarat, India</span><span class="meta-divider"></span><span>Open to software development internships</span></div>
+      </div>
+      <div class="hero-panel" aria-label="Developer focus">
+        <div class="panel-top"><span>FOCUS_AREAS</span><span class="panel-live">● ACTIVE</span></div>
+        <div class="code-line"><span class="line-no">01</span><span class="code-key">const</span> <span class="code-name">frontend</span> = <span class="code-value">"React"</span>;</div>
+        <div class="code-line"><span class="line-no">02</span><span class="code-key">const</span> <span class="code-name">backend</span> = <span class="code-value">"Node.js"</span>;</div>
+        <div class="code-line"><span class="line-no">03</span><span class="code-key">const</span> <span class="code-name">database</span> = <span class="code-value">"MongoDB"</span>;</div>
+        <div class="code-line"><span class="line-no">04</span><span class="code-key">const</span> <span class="code-name">goal</span> = <span class="code-value">"Build. Learn. Improve."</span>;</div>
+        <div class="panel-bottom"><span>FULL-STACK DEVELOPMENT</span><span>✳</span></div>
+      </div>
+      <a class="scroll-cue" href="#about" aria-label="Scroll to about section">SCROLL TO EXPLORE <span>↓</span></a>
+    </section>
+
+    <section class="section-wrap section-block" id="about">
+      <div class="section-heading"><p class="eyebrow">01 / ABOUT</p><h2>Curious by nature.<br><span class="muted">Practical by design.</span></h2></div>
+      <div class="about-copy"><p>I'm pursuing a Bachelor of Engineering in Computer Science and Engineering at SAL Institute of Technology and Engineering Research, affiliated with Gujarat Technological University.</p><p>I enjoy turning ideas into working applications — from designing responsive interfaces to building REST APIs, connecting databases and implementing authentication. My current focus is strengthening full-stack fundamentals and writing software that is easier to understand, maintain and extend.</p><a class="text-link" href="https://github.com/KunjPatidar20?tab=repositories" target="_blank" rel="noreferrer">Browse my repositories <span>↗</span></a></div>
+    </section>
+
+    <section class="section-wrap section-block" id="skills">
+      <div class="section-heading"><p class="eyebrow">02 / TOOLKIT</p><h2>Technologies I<br><span class="muted">work with.</span></h2></div>
+      <div class="skills-grid">
+        <article class="skill-card"><span class="skill-index">01</span><h3>Languages</h3><div class="skill-tags"><span>JavaScript</span><span>Python</span><span>HTML5</span><span>CSS3</span></div></article>
+        <article class="skill-card"><span class="skill-index">02</span><h3>Frontend</h3><div class="skill-tags"><span>React</span><span>Vite</span><span>Responsive UI</span></div></article>
+        <article class="skill-card"><span class="skill-index">03</span><h3>Backend & Data</h3><div class="skill-tags"><span>Node.js</span><span>Express.js</span><span>MongoDB</span><span>Mongoose</span></div></article>
+        <article class="skill-card"><span class="skill-index">04</span><h3>Engineering</h3><div class="skill-tags"><span>REST APIs</span><span>JWT</span><span>Git & GitHub</span><span>Postman</span><span>API integration</span></div></article>
+      </div>
+    </section>
+
+    <section class="section-wrap section-block projects-section" id="projects">
+      <div class="section-heading"><p class="eyebrow">03 / SELECTED WORK</p><h2>Projects built<br><span class="muted">to solve problems.</span></h2></div>
+      <div class="project-list">
+        <article class="project-card">
+          <div class="project-number">01</div><div class="project-main"><div class="project-topline"><span class="project-type">FULL-STACK · MERN</span><span class="project-year">ACADEMIC PROJECT</span></div><h3>Smart Inventory Manager</h3><p>A small-business inventory application with secure authentication, product management, search, stock summaries and low-stock alerts.</p><div class="project-tags"><span>React</span><span>Node.js</span><span>Express</span><span>MongoDB</span><span>JWT</span></div><a class="project-link" href="projects/smart-inventory-manager/README.md">Read project documentation <span>↗</span></a></div><div class="project-arrow">↗</div>
+        </article>
+        <article class="project-card">
+          <div class="project-number">02</div><div class="project-main"><div class="project-topline"><span class="project-type">FULL-STACK · WEB</span><span class="project-year">PERSONAL PROJECT</span></div><h3>Smart Campus Marketplace</h3><p>A campus marketplace prototype for students to list, discover and manage used academic items, with authentication and admin workflows.</p><div class="project-tags"><span>JavaScript</span><span>Node.js</span><span>Express</span><span>MongoDB</span><span>JWT</span></div><a class="project-link" href="projects/smart-campus-marketplace/README.md">Read project documentation <span>↗</span></a></div><div class="project-arrow">↗</div>
+        </article>
+        <article class="project-card">
+          <div class="project-number">03</div><div class="project-main"><div class="project-topline"><span class="project-type">AI API INTEGRATION</span><span class="project-year">PERSONAL PROJECT</span></div><h3>Chatur AI Assistant</h3><p>A browser-based chat interface with server-side AI provider integration, plus optional speech recognition and spoken responses where supported.</p><div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Node.js</span><span>Express</span></div><a class="project-link" href="projects/chatur-ai-assistant/README.md">Read project documentation <span>↗</span></a></div><div class="project-arrow">↗</div>
+        </article>
+      </div>
+      <p class="section-footnote">Project pages describe implementation scope and setup. Deployment and automated test coverage are not claimed unless explicitly documented.</p>
+    </section>
+
+    <section class="section-wrap section-block education-section" id="education">
+      <div class="section-heading"><p class="eyebrow">04 / EDUCATION</p><h2>Learning with<br><span class="muted">a builder's mindset.</span></h2></div>
+      <div class="education-card"><div class="education-mark">BE</div><div><p class="project-type">BACHELOR OF ENGINEERING</p><h3>Computer Science & Engineering</h3><p>SAL Institute of Technology and Engineering Research</p><p class="muted small-copy">Gujarat Technological University · Gujarat, India</p></div></div>
+    </section>
+
+    <section class="contact-band">
+      <div class="section-wrap contact-inner"><div><p class="eyebrow">LET'S CONNECT</p><h2>Have an opportunity<br>or an interesting idea?</h2><p>I'm interested in software development and full-stack web development internship opportunities.</p></div><a class="button button-primary" href="https://github.com/KunjPatidar20" target="_blank" rel="noreferrer">Connect on GitHub <span>↗</span></a></div>
+    </section>
+  </main>
+  <footer class="site-footer section-wrap"><a class="brand" href="#home"><span class="brand-mark">K</span><span>kunj<span class="brand-dot">.</span></span></a><span>Designed and built with care · <span id="year"></span></span><a href="#home">Back to top ↑</a></footer>
 </body>
 </html>
