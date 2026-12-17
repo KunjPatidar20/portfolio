@@ -1,70 +1,57 @@
-# Kunj Patel | Full-Stack Developer
+# Kunj Patel — Developer Portfolio
 
-Computer Science & Engineering student at SAL Institute of Technology and Engineering Research (GTU), building full-stack web applications and exploring practical AI/API integration. I am seeking software development, full-stack and web development internship opportunities where I can contribute to real projects, learn from experienced teams and strengthen my engineering skills.
+A personal portfolio repository showcasing my academic and self-directed software projects, technical skills, education and certifications.
 
-- **Location:** Ahmedabad, Gujarat, India
-- **Email:** [kunjptl2006@gmail.com](mailto:kunjptl2006@gmail.com)
+**Focus:** Web development · Full-stack development · Backend fundamentals
+
 - **GitHub:** [@KunjPatidar20](https://github.com/KunjPatidar20)
+- **LinkedIn:** [Kunj Patel](https://www.linkedin.com/in/kunj-patel-a213643b2)
+- **Email:** [kunjptl2006@gmail.com](mailto:kunjptl2006@gmail.com)
+- **Location:** Ahmedabad, Gujarat, India
 
-## Technical Skills
+## Portfolio contents
 
-| Area | Skills |
-|---|---|
-| Programming | Python, C, JavaScript |
-| Frontend | HTML5, CSS3, React.js |
-| Backend | Node.js, Express.js, REST APIs |
-| Database | MongoDB |
-| Authentication & integration | JWT authentication, API-based AI integration |
-| Developer tools | Git, GitHub, VS Code, Postman |
+The repository includes a responsive portfolio website and concise project overviews.
 
-## Experience
+| Project | Summary | Documentation |
+|---|---|---|
+| Smart Inventory Manager | Inventory records, product CRUD, stock updates, search, low-stock alerts and JWT authentication | [Overview](projects/smart-inventory-manager/README.md) |
+| Smart Campus Marketplace | Academic marketplace concept for pre-owned academic resources | [Overview](projects/smart-campus-marketplace/README.md) |
+| Chatur AI Assistant | Browser-based chat interface with server-side external AI API integration | [Overview](projects/chatur-ai-assistant/README.md) |
+| PlaceFlow | College placement management concept with student, company and administrator workflows | [Overview](projects/placeflow/README.md) |
+| Society Management System | Academic project concept for society information and routine management | [Overview](projects/society-management-system/README.md) |
 
-**Project Contributor — GTU / SAL Institute of Technology and Engineering Research**  
-*15-day Summer Internship Project · Web-Based Inventory Management*
+## Tech stack
 
-- Contributed to a web-based inventory management application for maintaining inventory records and streamlining stock-related operations.
-- Designed and implemented core functionality for product records and stock updates within the defined 15-day project timeline.
-- Designed the MongoDB database schema and developed REST API endpoints for inventory operations.
-- Implemented JWT-based authentication to secure user sessions and inventory data.
-
-## Featured Projects
-
-| Project | Overview |
-|---|---|
-| [Smart Inventory Manager](projects/smart-inventory-manager/README.md) | Full-stack MERN inventory application with JWT authentication, product create/edit/delete flows, stock updates, search and low-stock alerts. |
-| [Smart Campus Marketplace](projects/smart-campus-marketplace/README.md) | Campus marketplace concept for buying, selling and donating used books, lab coats and components, with listings and administration workflows. |
-| [Chatur AI Assistant](projects/chatur-ai-assistant/README.md) | Browser-based AI assistant integrating an external AI API through a server-side application, with optional speech features. |
-| [Society Management System](projects/society-management-system/README.md) | Academic project concept for organizing society-related information and routine management operations. |
-| [PlaceFlow](projects/placeflow/README.md) | College placement management system with student, company and administrator workflows, JWT authentication, job applications and applicant tracking. |
-
-## Certifications
-
-- **IBM Full Stack Developer** — IBM
-- **Data Visualisation: Empowering Business with Effective Insights** — TATA, issued through Forage
-- **Certificate of Fundamental Knowledge of E-Commerce** — EMPI Business School
+- **Languages:** JavaScript, Python, C
+- **Frontend:** HTML, CSS, React.js
+- **Backend:** Node.js, Express.js
+- **Database:** MongoDB
+- **Tools:** Git, GitHub, VS Code, Postman
+- **Concepts:** REST APIs, JWT authentication, API integration
 
 ## Education
 
-**Bachelor of Engineering (B.E.) — Computer Science & Engineering**  
-SAL Institute of Technology and Engineering Research, Gujarat Technological University (GTU)  
-Currently in 7th semester · **6th-semester CGPA: 7.43**
+**B.E. — Computer Science & Engineering**  
+SAL Institute of Technology and Engineering Research · Gujarat Technological University
 
-- Higher Secondary (Class 12) — Gujarat Board: **65.84%**
-- Secondary (Class 10) — Gujarat Board: **89.33%**
+## Certifications
 
-## Core Strengths
+- IBM Full Stack Developer — IBM
+- Data Visualisation: Empowering Business with Effective Insights — TATA / Forage
+- Certificate of Fundamental Knowledge of E-Commerce — EMPI Business School
 
-Problem solving · Analytical thinking · Communication and teamwork · Adaptability · Time management · Continuous learning
+## Run the portfolio locally
 
-## Other GitHub Work
+This repository contains a static HTML/CSS/JavaScript portfolio.
 
-- [LogisticsShippingRates](https://github.com/KunjPatidar20/LogisticsShippingRates)
-- [Centralized-repository-shipping_calculations](https://github.com/KunjPatidar20/Centralized-repository-shipping_calculations)
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/KunjPatidar20/portfolio.git
+   ```
+2. Open the project folder.
+3. Open `index.html` in a browser, or use the Live Server extension in VS Code.
 
-## Current Focus
+## Notes
 
-Building maintainable full-stack applications, strengthening backend engineering, improving software quality, and learning how to design secure and reliable software.
-
----
-
-*Project descriptions reflect the supplied resume and project material. Academic concepts are identified as such. No production deployment, professional employment, or automated test coverage is claimed unless explicitly documented.*
+Project summaries describe academic or personal project scope. They do not imply production deployment, professional employment or automated test coverage unless specifically documented.
