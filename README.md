@@ -35,6 +35,7 @@ Computer Science & Engineering student at SAL Institute of Technology and Engine
 | [Smart Campus Marketplace](projects/smart-campus-marketplace/README.md) | Campus marketplace concept for buying, selling and donating used books, lab coats and components, with listings and administration workflows. |
 | [Chatur AI Assistant](projects/chatur-ai-assistant/README.md) | Browser-based AI assistant integrating an external AI API through a server-side application, with optional speech features. |
 | [Society Management System](projects/society-management-system/README.md) | Academic project concept for organizing society-related information and routine management operations. |
+| [PlaceFlow](projects/placeflow/README.md) | College placement management system with student, company and administrator workflows, JWT authentication, job applications and applicant tracking. |
 
 ## Certifications
 
